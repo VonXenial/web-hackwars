@@ -335,26 +335,26 @@ function createModal() {
       <div class="modal-cost" id="modal-cost"></div>
       <div class="modal-effect">
         <div class="modal-section-label">
-          <img src="/svg-icons/icon_lightning.svg" class="inline-icon color-green" alt=""> EFECTO EN JUEGO
+          <img src="/svg-icons/icon_lightning.svg" class="inline-icon" alt=""> EFECTO EN JUEGO
         </div>
         <p id="modal-effect-text"></p>
       </div>
       <div class="modal-wiki" id="modal-wiki">
         <div class="modal-wiki-block">
           <div class="modal-section-label">
-            <img src="/svg-icons/icon_gear.svg" class="inline-icon color-green" alt=""> MECANISMO TÉCNICO
+            <img src="/svg-icons/icon_gear.svg" class="inline-icon" alt=""> MECANISMO TÉCNICO
           </div>
           <p id="modal-mecanismo"></p>
         </div>
         <div class="modal-wiki-block">
           <div class="modal-section-label">
-            <img src="/svg-icons/icon_explosion.svg" class="inline-icon color-red" alt=""> CONTEXTO E IMPACTO
+            <img src="/svg-icons/icon_explosion.svg" class="inline-icon" alt=""> CONTEXTO E IMPACTO
           </div>
           <p id="modal-impacto"></p>
         </div>
         <div class="modal-wiki-block">
           <div class="modal-section-label">
-            <img src="/svg-icons/icon_shield.svg" class="inline-icon color-cyan" alt=""> LÓGICA DE CONTENCIÓN
+            <img src="/svg-icons/icon_shield.svg" class="inline-icon" alt=""> LÓGICA DE CONTENCIÓN
           </div>
           <p id="modal-contencion"></p>
         </div>
@@ -380,7 +380,7 @@ function openModal(card) {
   typeBadge.className = `modal-type-badge type-badge-${card.type}`;
 
   document.getElementById('modal-icon-wrap').innerHTML =
-    `<img src="${card.icon}" alt="${card.name}" style="filter:${iconFilter}" onerror="this.style.display='none'" />`;
+    `<img src="${card.icon}" alt="${card.name}" onerror="this.style.display='none'" />`;
 
   document.getElementById('modal-cost').innerHTML =
     card.cost.split(',').map(c => `<span class="modal-cost-chip">${c.trim()}</span>`).join('');
@@ -424,7 +424,7 @@ function renderCards(packFilter) {
       <div class="card-type-badge"></div>
       ${hasWiki ? '<div class="card-wiki-indicator" title="Ver información técnica"><img src="/svg-icons/icon_book.svg" alt="Lore"></div>' : ''}
       <div class="card-icon-wrap">
-        <img src="${card.icon}" alt="${card.name}" loading="lazy" style="filter:${iconFilter}" onerror="this.style.display='none'" />
+        <img src="${card.icon}" alt="${card.name}" loading="lazy" onerror="this.style.display='none'" />
       </div>
       <div class="card-id">#${String(card.id).padStart(2,'0')} P${card.pack}</div>
       <div class="card-name">${card.name}</div>
