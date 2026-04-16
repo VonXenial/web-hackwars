@@ -1,0 +1,561 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" href="/logo_pixel.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      HackWars – Protocol Cards | Juego de Estrategia de Ciberseguridad
+    </title>
+    <meta
+      name="description"
+      content="HackWars Protocol Cards es un videojuego educativo de estrategia TCG donde la guerra cibernética se convierte en juego táctico. Usa cartas basadas en protocolos reales: DDoS, Firewall, Nmap y más."
+    />
+    <meta
+      name="keywords"
+      content="hackwars, tcg, juego cartas, ciberseguridad, hacking etico, strategy game, godot, cyberpunk"
+    />
+    <meta property="og:title" content="HackWars – Protocol Cards" />
+    <meta
+      property="og:description"
+      content="Donde la estrategia de cartas se encuentra con la guerra cibernética táctica."
+    />
+    <meta property="og:image" content="/logo.jpg" />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Orbitron:wght@400;700;900&family=Exo+2:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <!-- Scanlines overlay -->
+    <div class="scanlines" aria-hidden="true"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+      <div class="nav-container">
+        <a href="#hero" class="nav-logo">
+          <img src="/logo_pixel.png" alt="HackWars Logo" class="nav-logo-img" />
+          <span class="nav-logo-text"
+            >HACK<span class="accent">WARS</span></span
+          >
+        </a>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#about" class="nav-link">// Protocolo</a></li>
+          <li><a href="#cards" class="nav-link">// Cartas</a></li>
+          <li><a href="#gameplay" class="nav-link">// Mecánicas</a></li>
+          <li><a href="#roadmap" class="nav-link">// Roadmap</a></li>
+        </ul>
+        <button class="nav-toggle" id="nav-toggle" aria-label="Abrir menú">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="grid-overlay"></div>
+        <div class="particles" id="particles"></div>
+      </div>
+      <div class="hero-content">
+        <div class="hero-badge glitch-text" data-text="[ SISTEMA ONLINE ]">
+          [ SISTEMA ONLINE ]
+        </div>
+        <img src="/logo.jpg" alt="HackWars Protocol Cards" class="hero-logo" />
+        <h1 class="hero-title">
+          <span class="glitch-text hero-name" data-text="HACKWARS"
+            >HACKWARS</span
+          >
+          <span class="hero-subtitle">Protocol Cards</span>
+        </h1>
+        <p class="hero-tagline">
+          Donde la estrategia de cartas se encuentra con la guerra cibernética
+          táctica
+        </p>
+        <div class="hero-stats">
+          <div class="stat-item">
+            <span class="stat-number">50</span>
+            <span class="stat-label">Cartas</span>
+          </div>
+          <div class="stat-divider">|</div>
+          <div class="stat-item">
+            <span class="stat-number">5</span>
+            <span class="stat-label">Packs</span>
+          </div>
+          <div class="stat-divider">|</div>
+          <div class="stat-item">
+            <span class="stat-number">2</span>
+            <span class="stat-label">Recursos</span>
+          </div>
+        </div>
+        <div class="hero-cta">
+          <a href="#cards" class="btn btn-primary">
+            <span class="btn-icon">⚡</span> Ver Cartas
+          </a>
+          <a href="#gameplay" class="btn btn-secondary">
+            <span class="btn-icon">▶</span> Cómo Jugar
+          </a>
+        </div>
+        <div class="hero-tech-info">
+          <span class="tech-badge">Godot Engine 4.x</span>
+          <span class="tech-badge">TCG / Strategy</span>
+          <span class="tech-badge">Pre-Producción</span>
+        </div>
+      </div>
+      <div class="hero-scroll-hint">
+        <span>SCROLL DOWN</span>
+        <div class="scroll-arrow"></div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-prefix">// 01</span>
+          <h2 class="section-title">El Protocolo</h2>
+          <div class="section-line"></div>
+        </div>
+        <div class="about-grid">
+          <div class="about-text">
+            <p class="about-lead">
+              <strong>HackWars – Protocol Cards</strong> es un videojuego
+              educativo de estrategia en desarrollo, diseñado para fusionar la
+              profundidad de los juegos de cartas coleccionables (CCG/TCG) con
+              el posicionamiento táctico en un tablero.
+            </p>
+            <p>
+              El juego sumerge a los jugadores en el mundo de la
+              <span class="highlight">ciberseguridad y el hacking ético</span>,
+              utilizando conceptos técnicos reales como mecánicas de juego
+              centrales. Aprende mientras juegas: desde ataques DDoS hasta
+              firewalls, desde Nmap hasta Zero-Day exploits.
+            </p>
+            <div class="about-tags">
+              <span class="tag tag-attack">Ataque</span>
+              <span class="tag tag-defense">Defensa</span>
+              <span class="tag tag-utility">Utilidad</span>
+              <span class="tag tag-recon">Reconocimiento</span>
+            </div>
+          </div>
+          <div class="about-features">
+            <div class="feature-card" data-delay="0">
+              <div class="feature-icon">
+                <img src="/icons/icon_shield.svg" alt="Defensa" />
+              </div>
+              <h3>Combate Híbrido</h3>
+              <p>
+                Construcción de mazos + tablero táctico con posicionamiento en
+                grid.
+              </p>
+            </div>
+            <div class="feature-card" data-delay="100">
+              <div class="feature-icon">
+                <img src="/icons/icon_network.svg" alt="Red" />
+              </div>
+              <h3>Protocolos Reales</h3>
+              <p>
+                Cartas basadas en TCP/IP, DNS, SSL, exploits y herramientas
+                reales.
+              </p>
+            </div>
+            <div class="feature-card" data-delay="200">
+              <div class="feature-icon">
+                <img src="/icons/icon_gear.svg" alt="Recursos" />
+              </div>
+              <h3>Gestión de Recursos</h3>
+              <p>Administra CPU y Ancho de Banda para desplegar tus cartas.</p>
+            </div>
+            <div class="feature-card" data-delay="300">
+              <div class="feature-icon">
+                <img src="/icons/icon_star.svg" alt="Educativo" />
+              </div>
+              <h3>Enfoque Educativo</h3>
+              <p>
+                Aprende ciberseguridad real de forma progresiva y entretenida.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="board-preview">
+          <div class="board-label">[ TABLERO DE BATALLA – LA RED ]</div>
+          <div class="board-image-wrap">
+            <img
+              src="/board_grid.jpg"
+              alt="Tablero de juego HackWars"
+              class="board-img"
+              loading="lazy"
+            />
+            <div class="board-overlay">
+              <div class="board-node" style="top: 30%; left: 20%">
+                <span class="node-pulse"></span>
+                <span class="node-label">CORE</span>
+              </div>
+              <div class="board-node" style="top: 55%; left: 75%">
+                <span class="node-pulse"></span>
+                <span class="node-label">ACCESS_POINT</span>
+              </div>
+              <div class="board-node" style="top: 20%; left: 60%">
+                <span class="node-pulse node-enemy"></span>
+                <span class="node-label">ENEMY_CORE</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cards Section -->
+    <section class="cards-section" id="cards">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-prefix">// 02</span>
+          <h2 class="section-title">El Arsenal</h2>
+          <div class="section-line"></div>
+        </div>
+        <p class="section-desc">
+          50 cartas distribuidas en 5 packs temáticos. Cada carta representa una
+          herramienta, exploit o protocolo de ciberseguridad real.
+        </p>
+
+        <!-- Pack filter tabs -->
+        <div class="pack-tabs" id="pack-tabs">
+          <button class="pack-tab active" data-pack="all">Todos</button>
+          <button class="pack-tab" data-pack="1">
+            Pack 1 <span class="pack-sub">Esenciales</span>
+          </button>
+          <button class="pack-tab" data-pack="2">
+            Pack 2 <span class="pack-sub">Malware</span>
+          </button>
+          <button class="pack-tab" data-pack="3">
+            Pack 3 <span class="pack-sub">Reconocimiento</span>
+          </button>
+          <button class="pack-tab" data-pack="4">
+            Pack 4 <span class="pack-sub">Explotación</span>
+          </button>
+          <button class="pack-tab" data-pack="5">
+            Pack 5 <span class="pack-sub">Hardening</span>
+          </button>
+        </div>
+
+        <!-- Cards grid -->
+        <div class="cards-grid" id="cards-grid"></div>
+      </div>
+    </section>
+
+    <!-- Gameplay Section -->
+    <section class="gameplay" id="gameplay">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-prefix">// 03</span>
+          <h2 class="section-title">Las Mecánicas</h2>
+          <div class="section-line"></div>
+        </div>
+
+        <div class="gameplay-layout">
+          <!-- Turn phases -->
+          <div class="phases-panel">
+            <h3 class="panel-title">⚙ Fases del Turno</h3>
+            <div class="phase">
+              <div class="phase-num">01</div>
+              <div class="phase-info">
+                <h4>Recarga</h4>
+                <p>
+                  Recuperas tus recursos de CPU y Ancho de Banda para el turno.
+                </p>
+              </div>
+            </div>
+            <div class="phase">
+              <div class="phase-num">02</div>
+              <div class="phase-info">
+                <h4>Despliegue</h4>
+                <p>
+                  Coloca unidades (nodos, servidores) en tu zona segura del
+                  tablero.
+                </p>
+              </div>
+            </div>
+            <div class="phase">
+              <div class="phase-num">03</div>
+              <div class="phase-info">
+                <h4>Acción</h4>
+                <p>
+                  Juega cartas de protocolo para atacar, defender y mover
+                  unidades.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Resources -->
+          <div class="resources-panel">
+            <h3 class="panel-title">📡 Recursos del Sistema</h3>
+            <div class="resource-item">
+              <div class="resource-icon resource-cpu">
+                <img src="/icons/icon_core.svg" alt="CPU" />
+              </div>
+              <div class="res-info">
+                <h4>CPU</h4>
+                <p>
+                  Poder de procesamiento. Necesario para cartas de alto nivel
+                  como Rootkit o Botnet.
+                </p>
+              </div>
+            </div>
+            <div class="resource-item">
+              <div class="resource-icon resource-aw">
+                <img src="/icons/icon_network.svg" alt="Ancho de Banda" />
+              </div>
+              <div class="res-info">
+                <h4>Ancho de Banda (AW)</h4>
+                <p>
+                  Capacidad de red. Fundamental para Firewall, Sniffer y
+                  Redirecciones DNS.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Status effects -->
+          <div class="status-panel">
+            <h3 class="panel-title">🔴 Estados de Condición</h3>
+            <div class="status-grid">
+              <div class="status-item status-bad">
+                <span class="status-dot"></span>[Saturado]
+              </div>
+              <div class="status-item status-bad">
+                <span class="status-dot"></span>[Infectada]
+              </div>
+              <div class="status-item status-bad">
+                <span class="status-dot"></span>[Exposed]
+              </div>
+              <div class="status-item status-bad">
+                <span class="status-dot"></span>[Fijado]
+              </div>
+              <div class="status-item status-good">
+                <span class="status-dot status-dot-good"></span>[Invisible]
+              </div>
+              <div class="status-item status-good">
+                <span class="status-dot status-dot-good"></span>[Servicio]
+              </div>
+              <div class="status-item status-neutral">
+                <span class="status-dot status-dot-neutral"></span>[Trampa]
+              </div>
+              <div class="status-item status-neutral">
+                <span class="status-dot status-dot-neutral"></span>[Registro]
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Roles -->
+        <div class="roles-section">
+          <h3 class="panel-title center">⚔ Los Roles</h3>
+          <div class="roles-grid">
+            <div class="role-card role-hacker">
+              <div class="role-icon">💀</div>
+              <h4>Hacker</h4>
+              <p>
+                Especialista en ofensiva. Usa exploits, malware y técnicas de
+                infiltración para comprometer la red enemiga.
+              </p>
+              <div class="role-tags">
+                <span>DDoS</span><span>Trojan</span><span>Zero-Day</span>
+              </div>
+            </div>
+            <div class="role-vs">VS</div>
+            <div class="role-card role-sysadmin">
+              <div class="role-icon">🛡</div>
+              <h4>SysAdmin</h4>
+              <p>
+                Guardián de la red. Despliega firewalls, IDS y parches para
+                proteger su infraestructura bajo ataque.
+              </p>
+              <div class="role-tags">
+                <span>Firewall</span><span>IDS</span><span>Hardening</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Concepts Section -->
+    <section class="concepts" id="concepts">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-prefix">// 04</span>
+          <h2 class="section-title">Aprende Jugando</h2>
+          <div class="section-line"></div>
+        </div>
+        <p class="section-desc">
+          Conceptos reales de ciberseguridad integrados como mecánicas de juego.
+        </p>
+        <div class="concepts-grid">
+          <div class="concept-card">
+            <div class="concept-num">OSI</div>
+            <h4>Modelo de Capas</h4>
+            <p>
+              El tablero simula una red real con capas de abstracción basadas en
+              el modelo OSI simplificado.
+            </p>
+          </div>
+          <div class="concept-card">
+            <div class="concept-num">CVE</div>
+            <h4>Vulnerabilidades</h4>
+            <p>
+              Cartas como Zero-Day o SQL Injection representan exploits reales
+              con sus mecánicas originales.
+            </p>
+          </div>
+          <div class="concept-card">
+            <div class="concept-num">RED</div>
+            <h4>Attack Surface</h4>
+            <p>
+              Controla nodos y puntos de acceso para reducir la superficie de
+              ataque del oponente.
+            </p>
+          </div>
+          <div class="concept-card">
+            <div class="concept-num">CIA</div>
+            <h4>Tríada de Seguridad</h4>
+            <p>
+              Confidencialidad, Integridad y Disponibilidad reflejadas en los
+              estados de condición del juego.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Roadmap Section -->
+    <section class="roadmap" id="roadmap">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-prefix">// 05</span>
+          <h2 class="section-title">Estado del Sistema</h2>
+          <div class="section-line"></div>
+        </div>
+
+        <div class="status-bar">
+          <span class="status-label">FASE ACTUAL:</span>
+          <span class="status-value blink">PRE-PRODUCCIÓN Y DISEÑO</span>
+        </div>
+
+        <div class="roadmap-grid">
+          <div class="rm-phase rm-done">
+            <div class="rm-icon">✅</div>
+            <div class="rm-content">
+              <h4>Completado</h4>
+              <ul>
+                <li>Concepto central y propósito del juego</li>
+                <li>Logo e identidad visual principal</li>
+                <li>Game Design Document (GDD) detallado</li>
+                <li>Prototipado en papel – mecánicas base</li>
+                <li>Catálogo de 50 cartas (5 packs)</li>
+                <li>Arquitectura del sistema de juego</li>
+              </ul>
+            </div>
+          </div>
+          <div class="rm-phase rm-progress">
+            <div class="rm-icon">🔄</div>
+            <div class="rm-content">
+              <h4>En Progreso</h4>
+              <ul>
+                <li>Prototipo en Godot Engine</li>
+                <li>Diseño de interfaz de usuario</li>
+                <li>Sistema de combate y mecánicas</li>
+                <li>Arte de cartas y assets visuales</li>
+              </ul>
+            </div>
+          </div>
+          <div class="rm-phase rm-next">
+            <div class="rm-icon">📋</div>
+            <div class="rm-content">
+              <h4>Próximamente</h4>
+              <ul>
+                <li>Sistema de IA para modo single-player</li>
+                <li>Modo multijugador local</li>
+                <li>Tutorial interactivo</li>
+                <li>Balanceo de cartas y mecánicas</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="tech-stack">
+          <h3 class="panel-title center">Stack Tecnológico</h3>
+          <div class="tech-grid">
+            <div class="tech-item">
+              <span class="tech-icon">🎮</span>
+              <span class="tech-name">Godot 4.x</span>
+            </div>
+            <div class="tech-item">
+              <span class="tech-icon">📝</span>
+              <span class="tech-name">GDScript</span>
+            </div>
+            <div class="tech-item">
+              <span class="tech-icon">🎨</span>
+              <span class="tech-name">Pixel Art</span>
+            </div>
+            <div class="tech-item">
+              <span class="tech-icon">⚙</span>
+              <span class="tech-name">GLSL Shaders</span>
+            </div>
+            <div class="tech-item">
+              <span class="tech-icon">🐱</span>
+              <span class="tech-name">GitHub</span>
+            </div>
+            <div class="tech-item">
+              <span class="tech-icon">🔱</span>
+              <span class="tech-name">MIT License</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-brand">
+          <img src="/logo_pixel.png" alt="HackWars" class="footer-logo" />
+          <div>
+            <div class="footer-title">HackWars – Protocol Cards</div>
+            <div class="footer-sub">
+              © 2025 – Licencia MIT – Made with 💚 Godot Engine
+            </div>
+          </div>
+        </div>
+        <div class="footer-links">
+          <a
+            href="https://github.com"
+            class="footer-link"
+            target="_blank"
+            rel="noopener"
+            >GitHub</a
+          >
+          <a
+            href="https://godotengine.org"
+            class="footer-link"
+            target="_blank"
+            rel="noopener"
+            >Godot</a
+          >
+        </div>
+        <div class="footer-terminal">
+          <span id="footer-terminal-text"></span
+          ><span class="cursor-blink">_</span>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

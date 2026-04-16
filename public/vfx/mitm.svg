@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <filter id="glow"><feGaussianBlur stdDeviation="2" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <!-- Left node (victim A) -->
+  <circle cx="10" cy="32" r="7" fill="none" stroke="#ff4444" stroke-width="1.5" filter="url(#glow)"/>
+  <text x="7" y="35" font-family="monospace" font-size="8" fill="#ff6666">A</text>
+  <!-- Right node (victim B) -->
+  <circle cx="54" cy="32" r="7" fill="none" stroke="#ff4444" stroke-width="1.5" filter="url(#glow)"/>
+  <text x="51" y="35" font-family="monospace" font-size="8" fill="#ff6666">B</text>
+  <!-- Interceptor (center, diamond) -->
+  <polygon points="32,18 42,32 32,46 22,32" fill="none" stroke="#ff6644" stroke-width="2" filter="url(#glow)"/>
+  <!-- Eye in center -->
+  <ellipse cx="32" cy="32" rx="5" ry="3" fill="none" stroke="#ffaa44" stroke-width="1.5"/>
+  <circle cx="32" cy="32" r="1.5" fill="#ffaa44"/>
+  <!-- Connection lines -->
+  <line x1="17" y1="32" x2="22" y2="32" stroke="#ff4444" stroke-width="1.5" stroke-dasharray="2,2"/>
+  <line x1="42" y1="32" x2="47" y2="32" stroke="#ff4444" stroke-width="1.5" stroke-dasharray="2,2"/>
+  <!-- Sniffed data -->
+  <text x="24" y="14" font-family="monospace" font-size="5" fill="#ff4444" opacity="0.5">MITM</text>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <filter id="glow"><feGaussianBlur stdDeviation="2" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <!-- Database cylinder -->
+  <ellipse cx="32" cy="14" rx="18" ry="6" fill="none" stroke="#ff4444" stroke-width="2" filter="url(#glow)"/>
+  <line x1="14" y1="14" x2="14" y2="44" stroke="#ff4444" stroke-width="2"/>
+  <line x1="50" y1="14" x2="50" y2="44" stroke="#ff4444" stroke-width="2"/>
+  <ellipse cx="32" cy="44" rx="18" ry="6" fill="none" stroke="#ff4444" stroke-width="2"/>
+  <!-- Table rows -->
+  <line x1="14" y1="24" x2="50" y2="24" stroke="#ff6644" stroke-width="0.8" opacity="0.4"/>
+  <line x1="14" y1="34" x2="50" y2="34" stroke="#ff6644" stroke-width="0.8" opacity="0.4"/>
+  <!-- Syringe needle entering -->
+  <line x1="54" y1="8" x2="42" y2="28" stroke="#ffaa44" stroke-width="2" filter="url(#glow)"/>
+  <line x1="56" y1="4" x2="54" y2="8" stroke="#ffaa44" stroke-width="2.5"/>
+  <line x1="54" y1="2" x2="58" y2="6" stroke="#ffaa44" stroke-width="1.5"/>
+  <!-- Injected SQL -->
+  <text x="4" y="58" font-family="monospace" font-size="6" fill="#ff4444" opacity="0.6">OR 1=1</text>
+  <!-- Corrupted data -->
+  <text x="20" y="30" font-family="monospace" font-size="6" fill="#ff6644" opacity="0.5">DROP</text>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <filter id="glow"><feGaussianBlur stdDeviation="2" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <!-- Eye outline -->
+  <path d="M6,32 Q32,8 58,32 Q32,56 6,32 Z" fill="none" stroke="#44ff88" stroke-width="2" filter="url(#glow)"/>
+  <!-- Iris -->
+  <circle cx="32" cy="32" r="10" fill="none" stroke="#66ffaa" stroke-width="1.5"/>
+  <!-- Pupil -->
+  <circle cx="32" cy="32" r="4" fill="#44ff88"/>
+  <!-- Data waves radiating from eye -->
+  <path d="M10,18 Q6,14 4,8" fill="none" stroke="#44ff88" stroke-width="1" opacity="0.4"/>
+  <path d="M54,18 Q58,14 60,8" fill="none" stroke="#44ff88" stroke-width="1" opacity="0.4"/>
+  <!-- Packet dots being captured -->
+  <rect x="16" y="50" width="6" height="4" rx="1" fill="none" stroke="#66ffaa" stroke-width="1" opacity="0.5"/>
+  <rect x="29" y="52" width="6" height="4" rx="1" fill="none" stroke="#66ffaa" stroke-width="1" opacity="0.4"/>
+  <rect x="42" y="50" width="6" height="4" rx="1" fill="none" stroke="#66ffaa" stroke-width="1" opacity="0.5"/>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <filter id="glow"><feGaussianBlur stdDeviation="2" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <!-- Skull -->
+  <circle cx="32" cy="22" r="14" fill="none" stroke="#ff4444" stroke-width="2" filter="url(#glow)"/>
+  <circle cx="26" cy="20" r="3.5" fill="none" stroke="#ff6644" stroke-width="1.5"/>
+  <circle cx="38" cy="20" r="3.5" fill="none" stroke="#ff6644" stroke-width="1.5"/>
+  <path d="M28,30 L30,28 L32,30 L34,28 L36,30" fill="none" stroke="#ff6644" stroke-width="1.5"/>
+  <!-- Locked file below -->
+  <rect x="22" y="40" width="20" height="18" rx="2" fill="none" stroke="#ff4444" stroke-width="1.5"/>
+  <rect x="28" y="44" width="8" height="8" rx="1" fill="none" stroke="#ffaa44" stroke-width="1.5"/>
+  <circle cx="32" cy="48" r="1.5" fill="#ffaa44"/>
+  <line x1="32" y1="49" x2="32" y2="52" stroke="#ffaa44" stroke-width="1.5"/>
+  <!-- Chain links -->
+  <line x1="14" y1="46" x2="22" y2="46" stroke="#ff6644" stroke-width="1" stroke-dasharray="3,2"/>
+  <line x1="42" y1="46" x2="50" y2="46" stroke="#ff6644" stroke-width="1" stroke-dasharray="3,2"/>
+</svg>

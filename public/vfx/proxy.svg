@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <filter id="glow"><feGaussianBlur stdDeviation="2" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <!-- Shield shape -->
+  <path d="M32,6 L50,16 L50,36 Q50,52 32,58 Q14,52 14,36 L14,16 Z" fill="none" stroke="#4488ff" stroke-width="2" filter="url(#glow)"/>
+  <!-- Deflecting arrow -->
+  <line x1="6" y1="24" x2="20" y2="30" stroke="#ff4444" stroke-width="2"/>
+  <polygon points="20,30 16,26 18,32" fill="#ff4444"/>
+  <!-- Bounced arrow -->
+  <line x1="20" y1="30" x2="10" y2="44" stroke="#ff6644" stroke-width="1.5" stroke-dasharray="3,2"/>
+  <polygon points="10,44 14,42 12,46" fill="#ff6644" opacity="0.6"/>
+  <!-- Reverse arrows inside -->
+  <polyline points="26,28 32,22 38,28" fill="none" stroke="#66aaff" stroke-width="1.5"/>
+  <polyline points="26,36 32,42 38,36" fill="none" stroke="#66aaff" stroke-width="1.5"/>
+  <!-- PRX text -->
+  <text x="24" y="36" font-family="monospace" font-size="7" fill="#66aaff" opacity="0.6">PRX</text>
+</svg>

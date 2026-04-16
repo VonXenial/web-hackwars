@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <filter id="glow"><feGaussianBlur stdDeviation="2" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <!-- Onion layers (concentric) -->
+  <ellipse cx="32" cy="32" rx="26" ry="28" fill="none" stroke="#9944ff" stroke-width="2" filter="url(#glow)"/>
+  <ellipse cx="32" cy="32" rx="18" ry="20" fill="none" stroke="#aa66ff" stroke-width="1.5" opacity="0.7"/>
+  <ellipse cx="32" cy="32" rx="10" ry="12" fill="none" stroke="#bb88ff" stroke-width="1" opacity="0.5"/>
+  <!-- Core -->
+  <circle cx="32" cy="32" r="4" fill="#9944ff" fill-opacity="0.3" stroke="#cc99ff" stroke-width="1"/>
+  <!-- Anonymous route (zigzag) -->
+  <polyline points="4,56 14,48 24,56 34,48 44,56 54,48 60,56" fill="none" stroke="#9944ff" stroke-width="1.5" opacity="0.5"/>
+  <!-- Node dots on route -->
+  <circle cx="14" cy="48" r="2" fill="#aa66ff" opacity="0.6"/>
+  <circle cx="34" cy="48" r="2" fill="#aa66ff" opacity="0.6"/>
+  <circle cx="54" cy="48" r="2" fill="#aa66ff" opacity="0.6"/>
+</svg>

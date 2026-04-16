@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <filter id="glow"><feGaussianBlur stdDeviation="2" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <!-- Fish hook -->
+  <line x1="40" y1="4" x2="40" y2="30" stroke="#ff4444" stroke-width="1.5"/>
+  <path d="M40,30 Q40,42 32,42 Q24,42 24,36" fill="none" stroke="#ff4444" stroke-width="2" filter="url(#glow)"/>
+  <path d="M24,36 L20,40 L28,38" fill="none" stroke="#ff6644" stroke-width="1.5"/>
+  <!-- Email envelope (bait) -->
+  <rect x="10" y="48" width="22" height="14" rx="1" fill="none" stroke="#ff6644" stroke-width="1.5" filter="url(#glow)"/>
+  <polyline points="10,48 21,56 32,48" fill="none" stroke="#ff8844" stroke-width="1"/>
+  <!-- @ symbol -->
+  <text x="42" y="54" font-family="monospace" font-size="14" fill="#ff4444" opacity="0.6" filter="url(#glow)">@</text>
+  <!-- Hook line dots -->
+  <circle cx="40" cy="10" r="1" fill="#ff4444" opacity="0.4"/>
+  <circle cx="40" cy="18" r="1" fill="#ff4444" opacity="0.4"/>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <filter id="glow"><feGaussianBlur stdDeviation="2" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <!-- Horse head silhouette -->
+  <path d="M20,54 L20,30 Q20,20 26,14 L30,10 L28,18 Q34,12 38,14 L42,18 Q44,24 42,30 L40,34 L44,36 L44,54" 
+        fill="none" stroke="#ff4444" stroke-width="2" stroke-linejoin="round" filter="url(#glow)"/>
+  <!-- Eye -->
+  <circle cx="34" cy="22" r="2" fill="#ff6666"/>
+  <!-- Hidden door behind -->
+  <rect x="10" y="38" width="14" height="20" rx="1" fill="none" stroke="#ff4444" stroke-width="1" opacity="0.4" stroke-dasharray="3,2"/>
+  <!-- Door handle -->
+  <circle cx="21" cy="48" r="1.5" fill="none" stroke="#ff6666" stroke-width="1" opacity="0.5"/>
+  <!-- Binary leak -->
+  <text x="48" y="44" font-family="monospace" font-size="6" fill="#ff4444" opacity="0.5">01</text>
+  <text x="50" y="52" font-family="monospace" font-size="6" fill="#ff4444" opacity="0.4">10</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <filter id="glow"><feGaussianBlur stdDeviation="2" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <!-- Multi-key lock body -->
+  <rect x="16" y="28" width="32" height="28" rx="4" fill="none" stroke="#4488ff" stroke-width="2" filter="url(#glow)"/>
+  <!-- Shackle -->
+  <path d="M22,28 L22,16 Q22,6 32,6 Q42,6 42,16 L42,28" fill="none" stroke="#4488ff" stroke-width="2"/>
+  <!-- Multiple keyholes (multi-factor) -->
+  <circle cx="26" cy="40" r="3" fill="none" stroke="#66aaff" stroke-width="1.5"/>
+  <line x1="26" y1="43" x2="26" y2="48" stroke="#66aaff" stroke-width="1.5"/>
+  <circle cx="38" cy="40" r="3" fill="none" stroke="#66aaff" stroke-width="1.5"/>
+  <line x1="38" y1="43" x2="38" y2="48" stroke="#66aaff" stroke-width="1.5"/>
+  <!-- Factor indicators (phone + key + fingerprint) -->
+  <rect x="4" y="10" width="8" height="14" rx="2" fill="none" stroke="#66aaff" stroke-width="1" opacity="0.5"/>
+  <circle cx="8" cy="22" r="1" fill="#66aaff" opacity="0.5"/>
+  <!-- Fingerprint -->
+  <path d="M52,12 Q56,8 56,14 Q56,20 52,18" fill="none" stroke="#66aaff" stroke-width="1" opacity="0.5"/>
+  <path d="M54,12 Q56,10 56,14 Q56,18 54,16" fill="none" stroke="#66aaff" stroke-width="0.5" opacity="0.4"/>
+  <!-- Check marks -->
+  <polyline points="4,28 6,30 10,26" fill="none" stroke="#44ff88" stroke-width="1" opacity="0.6"/>
+  <polyline points="52,24 54,26 58,22" fill="none" stroke="#44ff88" stroke-width="1" opacity="0.6"/>
+</svg>
