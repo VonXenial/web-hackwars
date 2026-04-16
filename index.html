@@ -49,6 +49,7 @@
           <li><a href="#cards" class="nav-link">// Cartas</a></li>
           <li><a href="#gameplay" class="nav-link">// Mecánicas</a></li>
           <li><a href="#roadmap" class="nav-link">// Roadmap</a></li>
+          <li><a href="#team" class="nav-link">// Equipo</a></li>
         </ul>
         <button class="nav-toggle" id="nav-toggle" aria-label="Abrir menú">
           <span></span><span></span><span></span>
@@ -191,21 +192,8 @@
               alt="Tablero de juego HackWars"
               class="board-img"
               loading="lazy"
+              style="filter: none; opacity: 1;"
             />
-            <div class="board-overlay">
-              <div class="board-node" style="top: 30%; left: 20%">
-                <span class="node-pulse"></span>
-                <span class="node-label">CORE</span>
-              </div>
-              <div class="board-node" style="top: 55%; left: 75%">
-                <span class="node-pulse"></span>
-                <span class="node-label">ACCESS_POINT</span>
-              </div>
-              <div class="board-node" style="top: 20%; left: 60%">
-                <span class="node-pulse node-enemy"></span>
-                <span class="node-label">ENEMY_CORE</span>
-              </div>
-            </div>
           </div>
         </div>
       </div>
@@ -521,6 +509,73 @@
       </div>
     </section>
 
+    <!-- Team Section -->
+    <section class="team" id="team">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-prefix">// 06</span>
+          <h2 class="section-title">El Equipo</h2>
+          <div class="section-line"></div>
+        </div>
+        <p class="section-desc">Tres desarrolladores, una visión. HackWars es un proyecto indie construido con pasión por la ciberseguridad y los juegos de estrategia.</p>
+
+        <div class="team-grid">
+          <!-- Ian -->
+          <div class="team-card">
+            <div class="team-avatar">IC</div>
+            <h3 class="team-name">Ian Castro</h3>
+            <div class="team-role">Lead UI/UX · Arquitecto de Sistemas · VFX & Audio</div>
+            <p class="team-desc">Responsable de la identidad visual, shaders GLSL, sistema de audio y arquitectura de componentes del engine.</p>
+            <div class="team-links">
+              <a href="https://www.linkedin.com/in/ian-castro-540537378" target="_blank" rel="noopener" class="team-link">
+                <span>in</span> LinkedIn
+              </a>
+              <a href="https://www.instagram.com/ianctro_/" target="_blank" rel="noopener" class="team-link">
+                <span>ig</span> Instagram
+              </a>
+            </div>
+          </div>
+
+          <!-- Erik -->
+          <div class="team-card">
+            <div class="team-avatar">EE</div>
+            <h3 class="team-name">Erik Espinoza</h3>
+            <div class="team-role">Lead Gameplay · Arquitectura IA · Arte Visual</div>
+            <p class="team-desc">Diseña las mecánicas de combate, la lógica de IA del oponente, sprites y la base de datos de 50 protocolos.</p>
+            <div class="team-links">
+              <a href="https://x.com/krae_sp" target="_blank" rel="noopener" class="team-link">
+                <span>𝕏</span> X / Twitter
+              </a>
+              <a href="https://ko-fi.com/H2H71X9SHI" target="_blank" rel="noopener" class="team-link team-link-kofi">
+                <span>☕</span> Ko-fi
+              </a>
+            </div>
+          </div>
+
+          <!-- Joaquín -->
+          <div class="team-card">
+            <div class="team-avatar">JA</div>
+            <h3 class="team-name">Joaquín Aránguiz</h3>
+            <div class="team-role">Project Lead · Funding Lead · QA</div>
+            <p class="team-desc">Visión de producto, gestión del proyecto, financiamiento y control de calidad de la experiencia final.</p>
+            <div class="team-links">
+              <a href="https://www.linkedin.com/in/joaquin-aranguiz-003aa4379" target="_blank" rel="noopener" class="team-link">
+                <span>in</span> LinkedIn
+              </a>
+              <a href="https://www.instagram.com/juacking.m.c._666" target="_blank" rel="noopener" class="team-link">
+                <span>ig</span> Instagram
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="team-status">
+          <span class="team-status-dot"></span>
+          <span>Estado actual: <strong>Fase 19 completada</strong> — Sistema visual y núcleo de navegación estabilizados con alto grado de pulido profesional.</span>
+        </div>
+      </div>
+    </section>
+
     <!-- Footer -->
     <footer class="footer">
       <div class="footer-container">
@@ -535,7 +590,7 @@
         </div>
         <div class="footer-links">
           <a
-            href="https://github.com"
+            href="https://github.com/VonXenial/web-hackwars"
             class="footer-link"
             target="_blank"
             rel="noopener"

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <filter id="glow"><feGaussianBlur stdDeviation="2" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <!-- Vial/flask -->
+  <path d="M26,8 L26,24 L16,48 Q14,54 20,56 L44,56 Q50,54 48,48 L38,24 L38,8" fill="none" stroke="#ff4444" stroke-width="2" filter="url(#glow)"/>
+  <!-- Vial top -->
+  <rect x="24" y="4" width="16" height="6" rx="2" fill="none" stroke="#ff6644" stroke-width="1.5"/>
+  <!-- Toxic liquid -->
+  <path d="M20,44 Q32,38 44,44 L48,48 Q50,54 44,56 L20,56 Q14,54 16,48 Z" fill="#ff4444" fill-opacity="0.2" stroke="#ff4444" stroke-width="0.5"/>
+  <!-- Toxic drops -->
+  <circle cx="24" cy="42" r="2" fill="#66ff44" opacity="0.7"/>
+  <circle cx="36" cy="46" r="1.5" fill="#66ff44" opacity="0.6"/>
+  <circle cx="30" cy="50" r="1" fill="#66ff44" opacity="0.5"/>
+  <!-- Skull on vial -->
+  <text x="27" y="36" font-family="monospace" font-size="8" fill="#ff6644" opacity="0.6">ARP</text>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <filter id="glow"><feGaussianBlur stdDeviation="2" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <!-- Wrench -->
+  <path d="M18,46 L34,30 Q38,26 42,26 Q50,26 52,18 L48,22 L44,18 L48,14 Q40,16 40,24 Q40,28 36,32 L20,48 Z"
+        fill="none" stroke="#44ff88" stroke-width="2" stroke-linejoin="round" filter="url(#glow)"/>
+  <!-- Patch/band-aid cross -->
+  <rect x="24" y="8" width="16" height="6" rx="2" fill="none" stroke="#66ffaa" stroke-width="1.5" transform="rotate(-45 32 11)"/>
+  <rect x="24" y="8" width="16" height="6" rx="2" fill="none" stroke="#66ffaa" stroke-width="1.5" transform="rotate(45 32 11)"/>
+  <!-- Code fix dots -->
+  <circle cx="12" cy="52" r="1.5" fill="#44ff88" opacity="0.5"/>
+  <circle cx="16" cy="56" r="1" fill="#44ff88" opacity="0.4"/>
+  <circle cx="52" cy="40" r="1.5" fill="#44ff88" opacity="0.5"/>
+</svg>

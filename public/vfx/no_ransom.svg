@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <filter id="glow"><feGaussianBlur stdDeviation="2" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <!-- Ban circle -->
+  <circle cx="32" cy="28" r="20" fill="none" stroke="#4488ff" stroke-width="2.5" filter="url(#glow)"/>
+  <!-- Diagonal line (ban) -->
+  <line x1="18" y1="14" x2="46" y2="42" stroke="#4488ff" stroke-width="2.5" filter="url(#glow)"/>
+  <!-- Coin/money inside (being rejected) -->
+  <circle cx="32" cy="28" r="8" fill="none" stroke="#ffaa44" stroke-width="1.5" opacity="0.5"/>
+  <text x="29" y="32" font-family="monospace" font-size="10" fill="#ffaa44" opacity="0.5">$</text>
+  <!-- Broken chains -->
+  <line x1="6" y1="50" x2="14" y2="50" stroke="#ff6644" stroke-width="2" stroke-dasharray="3,2"/>
+  <line x1="50" y1="50" x2="58" y2="50" stroke="#ff6644" stroke-width="2" stroke-dasharray="3,2"/>
+  <!-- Break mark -->
+  <line x1="26" y1="48" x2="28" y2="52" stroke="#66ffaa" stroke-width="1.5"/>
+  <line x1="36" y1="48" x2="38" y2="52" stroke="#66ffaa" stroke-width="1.5"/>
+  <!-- Free text -->
+  <text x="18" y="62" font-family="monospace" font-size="7" fill="#66aaff" opacity="0.6">FREE</text>
+</svg>

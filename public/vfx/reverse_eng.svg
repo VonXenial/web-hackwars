@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <filter id="glow"><feGaussianBlur stdDeviation="2" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <!-- Main gear -->
+  <circle cx="32" cy="28" r="14" fill="none" stroke="#44ff88" stroke-width="2" filter="url(#glow)"/>
+  <!-- Gear teeth -->
+  <rect x="30" y="12" width="4" height="4" fill="#44ff88" opacity="0.6"/>
+  <rect x="30" y="40" width="4" height="4" fill="#44ff88" opacity="0.6"/>
+  <rect x="16" y="26" width="4" height="4" fill="#44ff88" opacity="0.6"/>
+  <rect x="44" y="26" width="4" height="4" fill="#44ff88" opacity="0.6"/>
+  <!-- Inner circle -->
+  <circle cx="32" cy="28" r="6" fill="none" stroke="#66ffaa" stroke-width="1"/>
+  <!-- Reverse arrow (counter-clockwise) -->
+  <path d="M40,16 A14,14 0 0,0 20,20" fill="none" stroke="#66ffaa" stroke-width="2" filter="url(#glow)"/>
+  <polygon points="20,20 24,16 22,24" fill="#66ffaa"/>
+  <!-- Code fragments disassembling -->
+  <text x="8" y="56" font-family="monospace" font-size="6" fill="#44ff88" opacity="0.5">MOV</text>
+  <text x="26" y="60" font-family="monospace" font-size="6" fill="#44ff88" opacity="0.4">JMP</text>
+  <text x="44" y="56" font-family="monospace" font-size="6" fill="#44ff88" opacity="0.5">RET</text>
+</svg>

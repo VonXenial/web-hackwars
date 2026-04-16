@@ -701,18 +701,14 @@ section {
   margin-bottom: 0.5rem;
 }
 .board-image-wrap {
-  position: relative;
   border: 1px solid var(--border-bright);
   border-radius: var(--radius);
-  overflow: hidden;
-  box-shadow: 0 0 40px rgba(0, 255, 65, 0.08);
+  box-shadow: 0 0 40px rgba(0,255,65,0.08);
 }
 .board-img {
   width: 100%;
   height: auto;
   display: block;
-  opacity: 0.75;
-  filter: saturate(0.5) hue-rotate(80deg) brightness(0.7);
 }
 .board-overlay {
   position: absolute;
@@ -1428,4 +1424,304 @@ section {
     flex-direction: column;
     align-items: center;
   }
+}
+
+/* ==========================================
+   CARD DESCRIPTION & WIKI INDICATOR
+   ========================================== */
+.card-desc {
+  font-size: 0.62rem;
+  color: var(--text-muted);
+  text-align: center;
+  margin-top: 0.4rem;
+  line-height: 1.4;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  line-clamp: 2;
+  overflow: hidden;
+}
+.card-wiki-indicator {
+  position: absolute;
+  top: 6px;
+  left: 6px;
+  font-size: 0.6rem;
+  opacity: 0.35;
+  transition: opacity var(--transition);
+  line-height: 1;
+}
+.card-item:hover .card-wiki-indicator { opacity: 1; }
+
+/* ==========================================
+   CARD MODAL
+   ========================================== */
+.card-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 2000;
+  background: rgba(0, 5, 0, 0.88);
+  backdrop-filter: blur(6px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.25s ease;
+}
+.card-modal-overlay.open {
+  opacity: 1;
+  pointer-events: auto;
+}
+.card-modal-box {
+  background: var(--bg-2);
+  border: 1px solid var(--border-bright);
+  border-radius: 8px;
+  padding: 2rem;
+  max-width: 580px;
+  width: 100%;
+  max-height: 88vh;
+  overflow-y: auto;
+  position: relative;
+  box-shadow: 0 0 60px rgba(0,255,65,0.12), 0 0 120px rgba(0,255,65,0.04);
+  transform: translateY(20px);
+  transition: transform 0.25s ease;
+  scrollbar-width: thin;
+  scrollbar-color: var(--border-bright) transparent;
+}
+.card-modal-overlay.open .card-modal-box { transform: translateY(0); }
+.modal-close {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  background: transparent;
+  border: 1px solid var(--border);
+  color: var(--text-muted);
+  font-size: 0.8rem;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all var(--transition);
+}
+.modal-close:hover { border-color: var(--red); color: var(--red); box-shadow: var(--glow-red); }
+.modal-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.25rem;
+  margin-bottom: 1.25rem;
+}
+.modal-icon-wrap {
+  width: 64px;
+  height: 64px;
+  flex-shrink: 0;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+}
+.modal-icon-wrap img { width: 100%; height: 100%; object-fit: contain; }
+.modal-title-group { flex: 1; }
+.modal-id {
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  color: var(--text-muted);
+  letter-spacing: 0.1em;
+  margin-bottom: 0.25rem;
+}
+.modal-name {
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--green);
+  text-shadow: var(--glow-green);
+  letter-spacing: 0.06em;
+  margin-bottom: 0.4rem;
+}
+.modal-type-badge {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  padding: 0.2rem 0.6rem;
+  border-radius: 3px;
+  border: 1px solid;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.type-badge-attack  { color: var(--red);    border-color: rgba(255,23,68,0.4);   background: rgba(255,23,68,0.08); }
+.type-badge-defense { color: var(--cyan);   border-color: rgba(0,229,255,0.4);   background: rgba(0,229,255,0.08); }
+.type-badge-utility { color: var(--yellow); border-color: rgba(255,234,0,0.4);   background: rgba(255,234,0,0.08); }
+.type-badge-recon   { color: var(--purple); border-color: rgba(224,64,251,0.4);  background: rgba(224,64,251,0.08); }
+.modal-cost { display: flex; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 1.25rem; }
+.modal-cost-chip {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  padding: 0.25rem 0.75rem;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  color: var(--text-dim);
+}
+.modal-section-label {
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  color: var(--green);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin-bottom: 0.4rem;
+  opacity: 0.7;
+}
+.modal-effect {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1rem;
+  margin-bottom: 1rem;
+}
+.modal-effect p {
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  color: var(--text);
+  line-height: 1.6;
+}
+.modal-wiki { display: none; }
+.modal-wiki-block {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1rem;
+  margin-bottom: 0.75rem;
+}
+.modal-wiki-block:last-child { margin-bottom: 0; }
+.modal-wiki-block p { font-size: 0.82rem; color: var(--text-dim); line-height: 1.65; }
+@media (max-width: 600px) {
+  .card-modal-box { padding: 1.25rem; }
+  .modal-name { font-size: 1.1rem; }
+  .modal-icon-wrap { width: 48px; height: 48px; }
+}
+
+/* ==========================================
+   TEAM SECTION
+   ========================================== */
+.team {
+  background: var(--bg-2);
+  border-top: 1px solid var(--border);
+}
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+.team-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.75rem;
+  text-align: center;
+  transition: all var(--transition);
+}
+.team-card:hover {
+  border-color: var(--border-bright);
+  box-shadow: var(--glow-green);
+  transform: translateY(-3px);
+}
+.team-avatar {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: rgba(0, 255, 65, 0.08);
+  border: 2px solid var(--border-bright);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--green);
+  text-shadow: var(--glow-green);
+  margin: 0 auto 1rem;
+  letter-spacing: 0.05em;
+}
+.team-name {
+  font-family: var(--font-display);
+  font-size: 1rem;
+  color: var(--text);
+  letter-spacing: 0.05em;
+  margin-bottom: 0.4rem;
+}
+.team-role {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  color: var(--green);
+  opacity: 0.75;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.75rem;
+  line-height: 1.5;
+}
+.team-desc {
+  font-size: 0.82rem;
+  color: var(--text-dim);
+  line-height: 1.55;
+  margin-bottom: 1.1rem;
+}
+.team-links {
+  display: flex;
+  gap: 0.5rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.team-link {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  padding: 0.3rem 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  color: var(--text-dim);
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  transition: all var(--transition);
+}
+.team-link:hover {
+  border-color: var(--green);
+  color: var(--green);
+  background: rgba(0, 255, 65, 0.06);
+}
+.team-link-kofi:hover {
+  border-color: var(--yellow);
+  color: var(--yellow);
+  background: rgba(255, 234, 0, 0.06);
+}
+.team-link span {
+  font-size: 0.75rem;
+  opacity: 0.7;
+}
+.team-status {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--text-dim);
+  padding: 0.75rem 1rem;
+  background: rgba(0, 255, 65, 0.03);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+.team-status strong { color: var(--green); }
+.team-status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--green);
+  box-shadow: var(--glow-green);
+  flex-shrink: 0;
+  animation: nodePulse 2s ease-in-out infinite;
 }

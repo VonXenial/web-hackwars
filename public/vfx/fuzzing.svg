@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <filter id="glow"><feGaussianBlur stdDeviation="2" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <!-- Bug body -->
+  <ellipse cx="32" cy="24" rx="12" ry="10" fill="none" stroke="#44ff88" stroke-width="2" filter="url(#glow)"/>
+  <!-- Bug head -->
+  <circle cx="32" cy="12" r="5" fill="none" stroke="#66ffaa" stroke-width="1.5"/>
+  <!-- Bug legs -->
+  <line x1="20" y1="20" x2="10" y2="14" stroke="#44ff88" stroke-width="1.5"/>
+  <line x1="20" y1="28" x2="10" y2="32" stroke="#44ff88" stroke-width="1.5"/>
+  <line x1="44" y1="20" x2="54" y2="14" stroke="#44ff88" stroke-width="1.5"/>
+  <line x1="44" y1="28" x2="54" y2="32" stroke="#44ff88" stroke-width="1.5"/>
+  <!-- Antennae -->
+  <line x1="28" y1="8" x2="22" y2="2" stroke="#66ffaa" stroke-width="1"/>
+  <line x1="36" y1="8" x2="42" y2="2" stroke="#66ffaa" stroke-width="1"/>
+  <!-- Magnifier overlay -->
+  <circle cx="42" cy="44" r="10" fill="none" stroke="#66ffaa" stroke-width="2" filter="url(#glow)"/>
+  <line x1="49" y1="51" x2="58" y2="60" stroke="#66ffaa" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Random data inside magnifier -->
+  <text x="36" y="44" font-family="monospace" font-size="6" fill="#44ff88" opacity="0.6">0xF</text>
+  <text x="36" y="50" font-family="monospace" font-size="6" fill="#44ff88" opacity="0.5">AAA</text>
+</svg>
