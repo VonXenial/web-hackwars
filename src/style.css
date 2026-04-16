@@ -523,14 +523,14 @@ ul {
   filter: invert(64%) sepia(80%) saturate(500%) hue-rotate(90deg) brightness(120%);
 }
 
-/* Color Filters for SVGs */
-.color-green { filter: invert(64%) sepia(80%) saturate(500%) hue-rotate(90deg) brightness(120%); }
-.color-cyan { filter: invert(80%) sepia(50%) saturate(1000%) hue-rotate(150deg); }
-.color-red { filter: invert(24%) sepia(94%) saturate(6000%) hue-rotate(340deg) brightness(95%); }
-.color-orange { filter: invert(60%) sepia(80%) saturate(1000%) hue-rotate(10deg); }
-.color-purple { filter: invert(40%) sepia(80%) saturate(2000%) hue-rotate(250deg); }
+/* Color Filters for SVGs (optimized for dark UI) */
+.color-green { filter: brightness(0) invert(1) sepia(1) saturate(1000%) hue-rotate(70deg) brightness(1.2); }
+.color-cyan { filter: brightness(0) invert(1) sepia(1) saturate(1000%) hue-rotate(140deg) brightness(1.2); }
+.color-red { filter: brightness(0) invert(1) sepia(1) saturate(1000%) hue-rotate(-20deg) brightness(1.2); }
+.color-orange { filter: brightness(0) invert(1) sepia(1) saturate(1000%) hue-rotate(10deg) brightness(1.2); }
+.color-purple { filter: brightness(0) invert(1) sepia(1) saturate(1000%) hue-rotate(240deg) brightness(1.2); }
 .color-white { filter: brightness(0) invert(1); }
-.color-dim { filter: invert(1) opacity(0.5); }
+.color-dim { filter: brightness(0) invert(1) opacity(0.5); }
 
 .hero-tech-info {
   display: flex;
